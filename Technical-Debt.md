@@ -1,2 +1,2 @@
 ## 01.07.2022
-- LoginDialog in routes folder
+- [ ] LoginDialog in routes folder
